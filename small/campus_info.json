@@ -1,0 +1,683 @@
+{
+ "_source": "한국교통대학교 누리집 캠퍼스지도 https://www.ut.ac.kr/prog/campusMap/kor/sub01_07_02/list.do?campus_code=dorm1",
+ "_fetched": "2026-11-25",
+ "buildings": {
+  "건설환경관": {
+   "code": "E13",
+   "site_name": "건설환경관",
+   "floors": [
+    {
+     "floor": "1층",
+     "items": [
+      "사회기반공학전공"
+     ]
+    },
+    {
+     "floor": "2층",
+     "items": [
+      "환경공학전공"
+     ]
+    },
+    {
+     "floor": "3층",
+     "items": [
+      "도시교통공학전공"
+     ]
+    },
+    {
+     "floor": "4층",
+     "items": [
+      "사회복지학과"
+     ]
+    }
+   ],
+   "url": "https://www.ut.ac.kr/prog/campusMap/kor/sub01_07_02/list.do?campus_code=dorm1",
+   "guess": false
+  },
+  "건축관A": {
+   "code": "E12",
+   "site_name": "건축관",
+   "floors": [
+    {
+     "floor": "1층",
+     "items": [
+      "건축공학전공",
+      "건축학전공"
+     ]
+    }
+   ],
+   "url": "https://www.ut.ac.kr/prog/campusMap/kor/sub01_07_02/list.do?campus_code=dorm1",
+   "guess": false
+  },
+  "경영항공관": {
+   "code": "E7",
+   "site_name": "경영항공관",
+   "floors": [
+    {
+     "floor": "2층",
+     "items": [
+      "항공서비스학과",
+      "항공운항학과"
+     ]
+    },
+    {
+     "floor": "3층",
+     "items": [
+      "경영학과"
+     ]
+    },
+    {
+     "floor": "4층",
+     "items": [
+      "비행훈련원",
+      "국제통상전공",
+      "공학교육혁신센터"
+     ]
+    }
+   ],
+   "url": "https://www.ut.ac.kr/prog/campusMap/kor/sub01_07_02/list.do?campus_code=dorm1",
+   "guess": false
+  },
+  "공동실험관": {
+   "code": "W9",
+   "site_name": "공동실험관",
+   "floors": [
+    {
+     "floor": "2층",
+     "items": [
+      "공동실험실습관 행정실"
+     ]
+    },
+    {
+     "floor": "3층",
+     "items": [
+      "3D프린팅센터"
+     ]
+    },
+    {
+     "floor": "5층",
+     "items": [
+      "과학문화진흥센터"
+     ]
+    },
+    {
+     "floor": "6층",
+     "items": [
+      "친환경에너지 부품소재 센터(RIC)"
+     ]
+    }
+   ],
+   "url": "https://www.ut.ac.kr/prog/campusMap/kor/sub01_07_02/list.do?campus_code=dorm1",
+   "guess": false
+  },
+  "국원생활관": {
+   "code": "E3",
+   "site_name": "국원생활관",
+   "floors": [
+    {
+     "floor": "1층",
+     "items": [
+      "국원생활관"
+     ]
+    }
+   ],
+   "url": "https://www.ut.ac.kr/prog/campusMap/kor/sub01_07_02/list.do?campus_code=dorm1",
+   "guess": false
+  },
+  "대학본부": {
+   "code": "E8",
+   "site_name": "대학본부",
+   "floors": [
+    {
+     "floor": "1층",
+     "items": [
+      "대학교육혁신원",
+      "보건실",
+      "T-SAFE사업단"
+     ]
+    },
+    {
+     "floor": "2층",
+     "items": [
+      "국제회의장"
+     ]
+    },
+    {
+     "floor": "3층",
+     "items": [
+      "교직원식당",
+      "글로컬대학30추진단"
+     ]
+    },
+    {
+     "floor": "4층",
+     "items": [
+      "종합상황실",
+      "박물관"
+     ]
+    },
+    {
+     "floor": "5층",
+     "items": [
+      "전시실"
+     ]
+    },
+    {
+     "floor": "6층",
+     "items": [
+      "교무과",
+      "기획과",
+      "총무과",
+      "재무과",
+      "동문회"
+     ]
+    },
+    {
+     "floor": "7층",
+     "items": [
+      "총장실",
+      "U-edu센터"
+     ]
+    },
+    {
+     "floor": "8층",
+     "items": [
+      "시설과",
+      "교수회",
+      "대회의실"
+     ]
+    }
+   ],
+   "url": "https://www.ut.ac.kr/prog/campusMap/kor/sub01_07_02/list.do?campus_code=dorm1",
+   "guess": false
+  },
+  "대학원동": {
+   "code": "W4",
+   "site_name": "대학원",
+   "floors": [
+    {
+     "floor": "1층",
+     "items": [
+      "평생교육원",
+      "장애학생지원센터"
+     ]
+    },
+    {
+     "floor": "2층",
+     "items": [
+      "입학과",
+      "대학원"
+     ]
+    },
+    {
+     "floor": "3층",
+     "items": [
+      "전산정보원"
+     ]
+    }
+   ],
+   "url": "https://www.ut.ac.kr/prog/campusMap/kor/sub01_07_02/list.do?campus_code=dorm1",
+   "guess": false
+  },
+  "동아리관": {
+   "code": "W15",
+   "site_name": "동아리관",
+   "floors": [
+    {
+     "floor": "1층",
+     "items": [
+      "동아리관"
+     ]
+    }
+   ],
+   "url": "https://www.ut.ac.kr/prog/campusMap/kor/sub01_07_02/list.do?campus_code=dorm1",
+   "guess": false
+  },
+  "시스템관 중원문화관": {
+   "code": "E4",
+   "site_name": "시스템관/국원문화관",
+   "floors": [
+    {
+     "floor": "1층",
+     "items": [
+      "국원문화관"
+     ]
+    },
+    {
+     "floor": "4층",
+     "items": [
+      "항공·기계설계전공"
+     ]
+    },
+    {
+     "floor": "5층",
+     "items": [
+      "에너지소재공학전공"
+     ]
+    },
+    {
+     "floor": "6층",
+     "items": [
+      "산업경영공학전공"
+     ]
+    }
+   ],
+   "url": "https://www.ut.ac.kr/prog/campusMap/kor/sub01_07_02/list.do?campus_code=dorm1",
+   "guess": false
+  },
+  "아이티관": {
+   "code": "W16",
+   "site_name": "IT관",
+   "floors": [
+    {
+     "floor": "2층",
+     "items": [
+      "전기공학전공"
+     ]
+    },
+    {
+     "floor": "3층",
+     "items": [
+      "유아교육학과"
+     ]
+    }
+   ],
+   "url": "https://www.ut.ac.kr/prog/campusMap/kor/sub01_07_02/list.do?campus_code=dorm1",
+   "guess": false
+  },
+  "역학시험동": {
+   "code": "E10",
+   "site_name": "역학시험동",
+   "floors": [
+    {
+     "floor": "1층",
+     "items": [
+      "역학시험동"
+     ]
+    }
+   ],
+   "url": "https://www.ut.ac.kr/prog/campusMap/kor/sub01_07_02/list.do?campus_code=dorm1",
+   "guess": false
+  },
+  "예성생활관": {
+   "code": "W11",
+   "site_name": "예성생활관",
+   "floors": [
+    {
+     "floor": "7~9층",
+     "items": [
+      "예성생활관"
+     ]
+    }
+   ],
+   "url": "https://www.ut.ac.kr/prog/campusMap/kor/sub01_07_02/list.do?campus_code=dorm1",
+   "guess": false
+  },
+  "운동장본부석": {
+   "code": "W19",
+   "site_name": "대운동장",
+   "floors": [
+    {
+     "floor": "1층",
+     "items": [
+      "대운동장"
+     ]
+    }
+   ],
+   "url": "https://www.ut.ac.kr/prog/campusMap/kor/sub01_07_02/list.do?campus_code=dorm1",
+   "guess": false
+  },
+  "인문사회관": {
+   "code": "E14",
+   "site_name": "인문사회관",
+   "floors": [
+    {
+     "floor": "1층",
+     "items": [
+      "제3행정실",
+      "인문사회소극장",
+      "Caffee"
+     ]
+    },
+    {
+     "floor": "2층",
+     "items": [
+      "영어영문학전공"
+     ]
+    },
+    {
+     "floor": "3층",
+     "items": [
+      "중국어전공"
+     ]
+    },
+    {
+     "floor": "4층",
+     "items": [
+      "행정정보학전공"
+     ]
+    },
+    {
+     "floor": "5층",
+     "items": [
+      "행정학전공"
+     ]
+    }
+   ],
+   "url": "https://www.ut.ac.kr/prog/campusMap/kor/sub01_07_02/list.do?campus_code=dorm1",
+   "guess": false
+  },
+  "인터넷창업보육센터": {
+   "code": "W17",
+   "site_name": "인터넷창업센터",
+   "floors": [
+    {
+     "floor": "1층",
+     "items": [
+      "인터넷창업센터"
+     ]
+    }
+   ],
+   "url": "https://www.ut.ac.kr/prog/campusMap/kor/sub01_07_02/list.do?campus_code=dorm1",
+   "guess": false
+  },
+  "종합강의관": {
+   "code": "W5",
+   "site_name": "종합강의관",
+   "floors": [
+    {
+     "floor": "1층",
+     "items": [
+      "학생과",
+      "학사관리과",
+      "농협",
+      "마트",
+      "우편취급국",
+      "안경점",
+      "복사실"
+     ]
+    },
+    {
+     "floor": "2층",
+     "items": [
+      "교양학부",
+      "자유전공학부"
+     ]
+    },
+    {
+     "floor": "3층",
+     "items": [
+      "제2행정실",
+      "스포츠의학전공"
+     ]
+    },
+    {
+     "floor": "4층",
+     "items": [
+      "음악학과"
+     ]
+    }
+   ],
+   "url": "https://www.ut.ac.kr/prog/campusMap/kor/sub01_07_02/list.do?campus_code=dorm1",
+   "guess": false
+  },
+  "중앙도서관": {
+   "code": "W20",
+   "site_name": "중앙도서관/교육관",
+   "floors": [
+    {
+     "floor": "1층",
+     "items": [
+      "열람실",
+      "북카페"
+     ]
+    },
+    {
+     "floor": "2층",
+     "items": [
+      "도서관행정실"
+     ]
+    },
+    {
+     "floor": "3층",
+     "items": [
+      "자료실",
+      "편의점"
+     ]
+    },
+    {
+     "floor": "4층",
+     "items": [
+      "스포츠산업학전공"
+     ]
+    },
+    {
+     "floor": "6층",
+     "items": [
+      "융합경영전공학과"
+     ]
+    },
+    {
+     "floor": "7층",
+     "items": [
+      "산업디자인공학전공"
+     ]
+    },
+    {
+     "floor": "8층",
+     "items": [
+      "커뮤니케이션디자인전공"
+     ]
+    },
+    {
+     "floor": "9층",
+     "items": [
+      "한국어문학전공"
+     ]
+    },
+    {
+     "floor": "10층",
+     "items": [
+      "교육대학원"
+     ]
+    }
+   ],
+   "url": "https://www.ut.ac.kr/prog/campusMap/kor/sub01_07_02/list.do?campus_code=dorm1",
+   "guess": false
+  },
+  "중앙정보관": {
+   "code": "W18",
+   "site_name": "미래융합정보관",
+   "floors": [
+    {
+     "floor": "1층",
+     "items": [
+      "AI로봇공학과",
+      "바이오메디컬융합학과"
+     ]
+    },
+    {
+     "floor": "2층",
+     "items": [
+      "소프트웨어학전공"
+     ]
+    },
+    {
+     "floor": "3층",
+     "items": [
+      "컴퓨터공학전공"
+     ]
+    },
+    {
+     "floor": "4층",
+     "items": [
+      "미디어＆콘텐츠학과"
+     ]
+    }
+   ],
+   "url": "https://www.ut.ac.kr/prog/campusMap/kor/sub01_07_02/list.do?campus_code=dorm1",
+   "guess": true
+  },
+  "중원생활관": {
+   "code": "W10",
+   "site_name": "중원생활관",
+   "floors": [
+    {
+     "floor": "1~9층",
+     "items": [
+      "중원생활관"
+     ]
+    }
+   ],
+   "url": "https://www.ut.ac.kr/prog/campusMap/kor/sub01_07_02/list.do?campus_code=dorm1",
+   "guess": false
+  },
+  "창업생산동": {
+   "code": "E11",
+   "site_name": "창업생산동",
+   "floors": [
+    {
+     "floor": "1층",
+     "items": [
+      "창업생산동"
+     ]
+    }
+   ],
+   "url": "https://www.ut.ac.kr/prog/campusMap/kor/sub01_07_02/list.do?campus_code=dorm1",
+   "guess": false
+  },
+  "체육관": {
+   "code": "W2",
+   "site_name": "아레나K",
+   "floors": [
+    {
+     "floor": "1층",
+     "items": [
+      "아레나K"
+     ]
+    }
+   ],
+   "url": "https://www.ut.ac.kr/prog/campusMap/kor/sub01_07_02/list.do?campus_code=dorm1",
+   "guess": true
+  },
+  "테크노관": {
+   "code": "E5",
+   "site_name": "테크노관",
+   "floors": [
+    {
+     "floor": "1층",
+     "items": [
+      "자동차공학전공"
+     ]
+    },
+    {
+     "floor": "2층",
+     "items": [
+      "제2행정실",
+      "기계공학전공",
+      "안전공학전공"
+     ]
+    }
+   ],
+   "url": "https://www.ut.ac.kr/prog/campusMap/kor/sub01_07_02/list.do?campus_code=dorm1",
+   "guess": false
+  },
+  "학군단": {
+   "code": "E15",
+   "site_name": "학군단",
+   "floors": [
+    {
+     "floor": "1층",
+     "items": [
+      "학군단"
+     ]
+    }
+   ],
+   "url": "https://www.ut.ac.kr/prog/campusMap/kor/sub01_07_02/list.do?campus_code=dorm1",
+   "guess": false
+  },
+  "학생회관": {
+   "code": "E6",
+   "site_name": "학생회관",
+   "floors": [
+    {
+     "floor": "1층",
+     "items": [
+      "국원 휘트니스클럽(헬스장)"
+     ]
+    },
+    {
+     "floor": "2층",
+     "items": [
+      "동아리연합회",
+      "전국국공립대노동조합"
+     ]
+    },
+    {
+     "floor": "3층",
+     "items": [
+      "예비군연대",
+      "총학생회실",
+      "학생복지위원회",
+      "졸업준비위원회",
+      "감사위원회",
+      "공무원직장협의회"
+     ]
+    },
+    {
+     "floor": "4층",
+     "items": [
+      "방송국",
+      "대학신문사",
+      "유물전시실",
+      "고시열람실"
+     ]
+    }
+   ],
+   "url": "https://www.ut.ac.kr/prog/campusMap/kor/sub01_07_02/list.do?campus_code=dorm1",
+   "guess": false
+  },
+  "항공기계실습관": {
+   "code": "E9",
+   "site_name": "항공,기계실습실",
+   "floors": [
+    {
+     "floor": "1층",
+     "items": [
+      "항공·기계실습실"
+     ]
+    }
+   ],
+   "url": "https://www.ut.ac.kr/prog/campusMap/kor/sub01_07_02/list.do?campus_code=dorm1",
+   "guess": false
+  },
+  "화학생명관": {
+   "code": "W7",
+   "site_name": "화학생명관",
+   "floors": [
+    {
+     "floor": "1층",
+     "items": [
+      "나노화학소재전공"
+     ]
+    }
+   ],
+   "url": "https://www.ut.ac.kr/prog/campusMap/kor/sub01_07_02/list.do?campus_code=dorm1",
+   "guess": false
+  },
+  "환경관": {
+   "code": "W22",
+   "site_name": "환경관",
+   "floors": [
+    {
+     "floor": "1층",
+     "items": [
+      "환경관"
+     ]
+    }
+   ],
+   "url": "https://www.ut.ac.kr/prog/campusMap/kor/sub01_07_02/list.do?campus_code=dorm1",
+   "guess": false
+  }
+ }
+}

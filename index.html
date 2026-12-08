@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>작은 교통대</title>
+<meta name="description" content="한국교통대학교 충주캠퍼스와 주변 1.6 km를 그린 3D 지도">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@400;500;600&family=Noto+Serif+KR:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="./small/ui.css">
+<script type="importmap">
+{
+  "imports": {
+    "three": "./lib/three/build/three.module.js",
+    "three/addons/": "./lib/three/examples/jsm/",
+    "three/examples/jsm/": "./lib/three/examples/jsm/",
+    "3d-tiles-renderer": "./lib/3d-tiles-renderer/src/index.js",
+    "3d-tiles-renderer/plugins": "./lib/3d-tiles-renderer/src/plugins/index.js"
+  }
+}
+</script>
+</head>
+<body data-ui="light">
+<div id="map"></div>
+
+<div class="loader" id="loader" role="status" aria-live="polite">
+  <div class="box">
+    <h1>작은 교통대</h1>
+    <p class="sub">한국교통대학교 충주캠퍼스와 주변 1.6 km를 그린 3D 지도</p>
+    <div class="track"><div class="fill" id="loadfill"></div></div>
+    <div class="msg" id="loadmsg">장면을 준비하는 중…</div>
+  </div>
+</div>
+
+<script type="module">
+// 장면(scene.js, 주소에 ?mock 이 있으면 시험용 가짜 장면)을 먼저 실행해 window.Small 을 만든 뒤 화면 층을 붙인다.
+const mock = new URLSearchParams(location.search).has("mock");
+try {
+  await import(mock ? "./small/mock-scene.js" : "./small/scene.js");
+} catch (err) {
+  console.error("장면 모듈을 불러오지 못했습니다", err);
+  const reason = String(err?.message || err);
+  document.querySelector("#loader").classList.add("err");
+  document.querySelector(".track").hidden = true;
+  document.querySelector("#loadmsg").textContent = /webgl/i.test(reason)
+    ? "WebGL을 시작할 수 없습니다. 브라우저 설정에서 그래픽 가속을 켜고 브라우저를 다시 시작해 주세요."
+    : "장면을 열 수 없습니다. " + reason;
+  const retry = document.createElement("button");
+  retry.textContent = "다시 열기";
+  retry.onclick = () => location.reload();
+  document.querySelector("#loadmsg").after(retry);
+}
+if (!document.querySelector("#loader.err")) {
+  await import("./small/ui.js");
+  // 화면 층 위에 얹는 것들: 구름 인트로, 소리, 내 장소 목록, TV 모드
+  for (const m of ["intro", "sound", "lists", "tv"]) import(`./small/${m}.js`).catch((err) => console.error(m, err));
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,52 @@
+{
+ "half": 800.0,
+ "origin": {
+  "x0": 277600.0,
+  "y0": 486100.0,
+  "crs": "EPSG:5186"
+ },
+ "ground": {
+  "tiles": 4,
+  "tile_m": 400.0,
+  "tile_px": 4000,
+  "pattern": "ground/g_{r}_{c}.jpg",
+  "pattern_half": "ground/h_{r}_{c}.jpg",
+  "surface_mask": "surface_mask.png"
+ },
+ "dem": {
+  "file": "dem.bin",
+  "n": 801,
+  "step": 2.0,
+  "scale": 100,
+  "min": 63.12238311767578,
+  "max": 239.7814483642578,
+  "source": "dtm_1m.tif"
+ },
+ "sun": {
+  "azimuth": 102,
+  "elevation": 44,
+  "note": "항공사진 그림자에서 추정한 촬영 당시 해 방향"
+ },
+ "photo_date": "2026-05-15",
+ "trees": {
+  "file": "trees.bin",
+  "count": 10986,
+  "fields": [
+   "e",
+   "n",
+   "ground",
+   "height",
+   "radius",
+   "r",
+   "g",
+   "b",
+   "kind"
+  ],
+  "source": "painted crowns",
+  "canopy": "canopy/c_{r}_{c}.jpg",
+  "outline": "crown_radii.bin",
+  "rays": 24,
+  "canopy_pad_m": 16.0
+ },
+ "build": "20261128174213"
+}
